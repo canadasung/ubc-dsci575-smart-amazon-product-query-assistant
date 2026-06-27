@@ -42,8 +42,8 @@ The Hybrid RAG pipeline merges the precision of exact keyword matching (BM25) wi
 ### Clone the project and install the Python environment
 ```bash
 # Clone the repository
-git clone https://github.com/UBC-MDS/DSCI_575_project_hli76_wnsong.git
-cd DSCI_575_project_hli76_wnsong
+git clone https://github.com/canadasung/ubc-dsci575-smart-amazon-product-query-assistant.git
+cd ubc-dsci575-smart-amazon-product-query-assistant
 
 # Create and activate the conda environment
 conda env create -f environment.yml
